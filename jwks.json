@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "ecw-key-1",
+      "use": "sig",
+      "alg": "RS384",
+      "n": "y7_2wYPSS4AONED3OVI475UCXlOAKpxO6-HoNr2RMfkx151U-oFw-_iVZGYFN8Vl_9nAfNBuNsa212fAxnDCXkVrLx40S_9yyqk2rBg8I-WgdpSy7TtHgfQdQB9plHtIaL22wCsgMAXGBFWafWwqGelKdFT_7xUq1VpFfQMOHHrRyMm0mSB_aP25MDjhZKzhtAK3kr_5t46zs35O_7QVPZVvtnEP_Hdy4S7Hsnz5LXihUhkmPt2VflELVdgze2Wwc6XzHOfz3e241APYE0iEShO7mniqqTFmROzmaf0fdHQLgw-IwtorCMngNvfl7NbehAzTtD5Gbqcpzv1m3yNBEG4CDr6RrPArnA5QEu-CWe6FF3Ib91LFVxdIE3cU-MiBo2RQzdZ8PSs8CM2XLknYzsCPoS1WfLsTq80a4U69zuqSGjUhLM3mLLGuVyXpgPjbwsA0f4JfMFdi_Ok9S6zoF8u1vl3PfwS_3FefCwM7Fs74ZtK60ImjrBssoklriBA7jktbrRJTrBCGgr_qGYcGGoKoGfppE8t0ByQ6JdYnIl9vc7LLrTyRvcBLXY60W2Mjl7GLP5eCXjthNViRw5EcGukZfYDDdmrnKRy64y8s5XEvikjv61GDHMrXmKzKKXlWr0fdEuaNCiLfA6wnwk3EWg4EVHYvd9fn4OpmqwO9D1c",
+      "e": "AQAB"
+    }
+  ]
+}
