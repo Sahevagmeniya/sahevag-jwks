@@ -1,11 +1,12 @@
 {
-  "alg": "RS256",
-  "e": "AQAB",
-  "ext": true,
-  "key_ops": [
-    "verify"
-  ],
-  "kty": "RSA",
-  "n": "r42dWgFRfe_Il1nWSe5fEUIEcbecZLGGZRWC00yx6KTkXwUF_zI9LA7A2xo839gM7wLJdQpVRTsKOXAEkrDAEUy4_I3PC4zaG3J33tN8PNfWxOmTiq6jti8EFizHTvCGzapRo1ARYaS7nkTmQ-xnUlBBvuO7c7qIMpAzc7TcXjht82fMeiNrND7pVwEeQ-xr2aElsY_ikAnZMtmqcahYjaVBTvCPK_EPjYLFy9XxaXatZiM_iKUsL0BCtfXduzQqFv9IdntlV9N0GpXtDGi0mIbuGdhRmoIWd-qBg9MxocPQa3bos1Gjl1CYTAg2fpcQRCe6p7DwTLH5vg5ry62aSw",
-  "kid": "ecw-key-1"
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "ecw-key-1",
+      "use": "sig",
+      "alg": "RS384",
+      "n": "r42dWgFRfe_Il1nWSe5fEUIEcbecZLGGZRWC00yx6KTkXwUF_zI9LA7A2xo839gM7wLJdQpVRTsKOXAEkrDAEUy4_I3PC4zaG3J33tN8PNfWxOmTiq6jti8EFizHTvCGzapRo1ARYaS7nkTmQ-xnUlBBvuO7c7qIMpAzc7TcXjht82fMeiNrND7pVwEeQ-xr2aElsY_ikAnZMtmqcahYjaVBTvCPK_EPjYLFy9XxaXatZiM_iKUsL0BCtfXduzQqFv9IdntlV9N0GpXtDGi0mIbuGdhRmoIWd-qBg9MxocPQa3bos1Gjl1CYTAg2fpcQRCe6p7DwTLH5vg5ry62aSw",
+      "e": "AQAB"
+    }
+  ]
 }
